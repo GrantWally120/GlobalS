@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "version": "221b88e2018d",
+ "generatedAt": "2026-12-12T09:56:18.391Z",
+ "source": {
+  "name": "CelesTrak",
+  "url": "https://celestrak.org/NORAD/elements/",
+  "note": "General perturbations (GP) orbital data in CCSDS OMM form, originally from the U.S. Space Force (18th/19th SDS) via Space-Track.org."
+ },
+ "files": {
+  "catalog": "catalog.json?v=221b88e2018d",
+  "groups": "groups.json?v=221b88e2018d"
+ },
+ "counts": {
+  "objects": 17100
+ },
+ "epoch": {
+  "min": "2026-11-19T03:18:24.319Z",
+  "median": "2026-12-11T23:18:27.943Z",
+  "max": "2026-12-12T20:47:11.299Z"
+ },
+ "dropped": {
+  "invalid": 0,
+  "propagation": 0
+ },
+ "groups": {
+  "active": {
+   "status": "fresh",
+   "count": 16963,
+   "fetchedAt": "2026-12-12T09:55:54.903Z",
+   "attemptedAt": "2026-12-12T09:55:54.668Z",
+   "http": 200,
+   "bytes": 7106447
+  },
+  "stations": {
+   "status": "fresh",
+   "count": 17,
+   "fetchedAt": "2026-12-12T09:55:57.086Z",
+   "attemptedAt": "2026-12-12T09:55:57.086Z",
+   "http": 200,
+   "bytes": 7178
+  },
+  "visual": {
+   "status": "fresh",
+   "count": 156,
+   "fetchedAt": "2026-12-12T09:55:59.253Z",
+   "attemptedAt": "2026-12-12T09:55:59.252Z",
+   "http": 200,
+   "bytes": 64729
+  },
+  "gps-ops": {
+   "status": "fresh",
+   "count": 32,
+   "fetchedAt": "2026-12-12T09:56:01.337Z",
+   "attemptedAt": "2026-12-12T09:56:01.336Z",
+   "http": 200,
+   "bytes": 13243
+  },
+  "glo-ops": {
+   "status": "fresh",
+   "count": 28,
+   "fetchedAt": "2026-12-12T09:56:03.552Z",
+   "attemptedAt": "2026-12-12T09:56:03.552Z",
+   "http": 200,
+   "bytes": 11522
+  },
+  "galileo": {
+   "status": "fresh",
+   "count": 32,
+   "fetchedAt": "2026-12-12T09:56:05.702Z",
+   "attemptedAt": "2026-12-12T09:56:05.701Z",
+   "http": 200,
+   "bytes": 13265
+  },
+  "beidou": {
+   "status": "fresh",
+   "count": 37,
+   "fetchedAt": "2026-12-12T09:56:07.838Z",
+   "attemptedAt": "2026-12-12T09:56:07.837Z",
+   "http": 200,
+   "bytes": 15231
+  },
+  "weather": {
+   "status": "fresh",
+   "count": 75,
+   "fetchedAt": "2026-12-12T09:56:09.945Z",
+   "attemptedAt": "2026-12-12T09:56:09.944Z",
+   "http": 200,
+   "bytes": 30860
+  },
+  "resource": {
+   "status": "fresh",
+   "count": 166,
+   "fetchedAt": "2026-12-12T09:56:12.044Z",
+   "attemptedAt": "2026-12-12T09:56:12.043Z",
+   "http": 200,
+   "bytes": 68775
+  },
+  "science": {
+   "status": "fresh",
+   "count": 44,
+   "fetchedAt": "2026-12-12T09:56:14.140Z",
+   "attemptedAt": "2026-12-12T09:56:14.139Z",
+   "http": 200,
+   "bytes": 18115
+  },
+  "amateur": {
+   "status": "fresh",
+   "count": 97,
+   "fetchedAt": "2026-12-12T09:56:16.229Z",
+   "attemptedAt": "2026-12-12T09:56:16.228Z",
+   "http": 200,
+   "bytes": 40697
+  },
+  "last-30-days": {
+   "status": "fresh",
+   "count": 182,
+   "fetchedAt": "2026-12-12T09:56:18.332Z",
+   "attemptedAt": "2026-12-12T09:56:18.326Z",
+   "http": 200,
+   "bytes": 76854
+  }
+ }
+}
